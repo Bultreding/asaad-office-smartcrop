@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مكتب أسعد الجنابي</title>
+<meta name="claude:search" content="منصة مكتب أسعد الجنابي بإدارة سيد عبدالله لتجهيز المستمسكات: رفع الصور، تعديل الزوايا والمنظور، ترتيبها بالمقاس على A4 وحفظها PDF أو JPG. Iraqi document scanner and A4 print layout.">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header><h1>مكتب أسعد الجنابي</h1><div>بإدارة سيد عبدالله</div><button id="theme">ليلي / نهاري</button></header>
+<main>
+<section id="home"><input id="q" type="search" placeholder="ابحث عن مستمسك"><div id="cats"></div></section>
+<section id="work" hidden>
+<div class="row"><button id="back">رجوع</button><h2 id="title"></h2></div>
+<div class="row">العرض <input id="w" type="number" min="10" max="287" step="0.01">الارتفاع <input id="h" type="number" min="10" max="287" step="0.01">ملم <button id="reset">المقاس الافتراضي</button></div>
+<div id="note"></div><div id="count"></div><div id="slots"></div>
+<div class="row"><select id="orient"><option value="p">A4 عمودي</option><option value="l">A4 أفقي</option></select>عدد النسخ <input id="copies" type="number" min="1" max="60" value="1"><select id="marks"><option value="frame">إطار القص</option><option value="cut">علامات قص خارجية</option><option value="none">بلا علامات</option></select><select id="mode"><option value="seq">ترتيب متتابع</option><option value="group">تجميع الوجوه ثم الظهور</option><option value="duplex">طباعة على الوجهين</option></select></div>
+<div class="row"><button class="gold" id="make">معاينة الورقة</button><button id="pdf" disabled>حفظ PDF</button><button id="jpg" disabled>حفظ JPG</button><button id="wipe">حذف جميع الصور</button></div>
+<p id="status" role="status"></p><div id="pages"></div>
+</section></main>
+<script src="js/smartcrop.js"></script>
+<script src="js/app.js"></script></body></html>
